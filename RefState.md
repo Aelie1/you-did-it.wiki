@@ -18,7 +18,7 @@ A map item describes a clickable area on the map that triggers a result. A map i
 
 * `shape`: (`string`) area shape, can be any of valid html shape attribute for a map tag that is `rect`, `circle` or `poly`.
 * `area`: (`string`) area coordinates according to its shape. For a `rect` it is `x1, y1, x2, y2` with x1 and y1 the coordinates of the top left point and x2 and y2 the coordinates of the bottom right point. For a `circle` it is `x, y, radius` with x and y the center coordinates. For a polygon it is a succession of `x` and `y` for all the points.
-* `result`: (result object) the result triggered when the item is clicked. See [result reference](/you-did-it/wiki/RefResult)
+* `result`: (result object) the result triggered when the item is clicked. See [[result reference|RefResult]]
 
 ## State action
 
@@ -36,4 +36,4 @@ All actions are checked in the order they are declared when an action is done. I
 * If there is a `if` the condition is checked. If met the `result` is triggered and parsing stops. If it is not met the `else` result is triggered if present and parsing stops. If absent the next action is checked.
 * Otherwise the next action is checked until the last one
 
-See also [result reference](/you-did-it/wiki/RefResult) and [condition reference](/you-did-it/wiki/RefCondition)
+See also [[result reference|RefResult]] and [[condition reference|RefCondition]]
