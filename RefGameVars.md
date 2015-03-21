@@ -64,7 +64,7 @@ Each one is displayed below the other.
 
 `array` of state objects.
 
-See [state reference](/you-did-it/wiki/RefState)
+See [[state reference|RefState]]
 
 ### bad\_ends, good\_ends
 
