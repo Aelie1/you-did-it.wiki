@@ -61,4 +61,4 @@ Continuing with my_game, set as follow:
         'chest',
     ];
 
-Now if we run the game again, we have some data in panel, but still nothing to do. Let's continue by setting a context to play with by defining a [game state](/you-did-it/pages/GameState).
+Now if we run the game again, we have some data in panel, but still nothing to do. Let's continue by setting a context to play with by defining a [game state](/you-did-it/wiki/GameState).

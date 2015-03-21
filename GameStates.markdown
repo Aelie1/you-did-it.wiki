@@ -100,4 +100,4 @@ Your first state should look like this once all elements are defined:
         }
     ];
 
-Once our first state is defined, running the game should show it but you can't really do anything for now. The next part will talk about [actions](/you-did-it/pages/GameResults), for the map and for using items.
+Once our first state is defined, running the game should show it but you can't really do anything for now. The next part will talk about [actions](/you-did-it/wiki/GameResults), for the map and for using items.

@@ -2,7 +2,7 @@
 
 Actions and results are the core of interactivity for your game. Users will try anything and most likely stupid actions by combining an action with some targets.
 
-Each defined action has a result. Clicking on a map item will also trigger a result as seen previously in [defining maps](/you-did-it/pages/GameStates).
+Each defined action has a result. Clicking on a map item will also trigger a result as seen previously in [defining maps](/you-did-it/wiki/GameStates).
 
 ## Actions
 
@@ -10,7 +10,7 @@ An action is broken into two parts. The actual `action` and it's associated `res
 
 Each `state` has an `actions` attribute that is an array of actions.
 
-The `action` part is an array holding an action code as defined in [initial data](/you-did-it/pages/GameStart) followed by the targets. A target may be an object, an item in inventory or even an inventory location.
+The `action` part is an array holding an action code as defined in [initial data](/you-did-it/wiki/GameStart) followed by the targets. A target may be an object, an item in inventory or even an inventory location.
 
 For example an action can be defined this way:
 
@@ -91,4 +91,4 @@ In this state the player has to inspect the door to find the lock and use the ke
         }
     ];
 
-Now the only missing parts is [defining endings](/you-did-it/pages/GameEndings)
+Now the only missing parts is [defining endings](/you-did-it/wiki/GameEndings)
