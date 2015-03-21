@@ -33,7 +33,7 @@ You should now have the following files and folders
     /games/my_game/game.js
     /games/my_game/language.js
 
-Next step is [setting the initial data](/you-did-it/wiki/GameStart).
+Next step is [[setting the initial data|GameStart]].
 
 ## More files
 
